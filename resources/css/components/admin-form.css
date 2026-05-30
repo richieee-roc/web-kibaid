@@ -1,0 +1,243 @@
+/* Admin Form Styles */
+.admin-form-container {
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+.admin-form-card {
+    border-radius: 1.5rem;
+    border: 1px solid #d1d5db;
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.admin-form-card.dark {
+    border-color: #374151;
+    background: #111111;
+}
+
+.admin-form-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1b1b18;
+    margin-bottom: 2rem;
+}
+
+.admin-form-card.dark .admin-form-title {
+    color: white;
+}
+
+.admin-form {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.admin-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.admin-form .form-row {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.admin-form .form-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.admin-form.dark .form-label {
+    color: #9ca3af;
+}
+
+.admin-form .form-input,
+.admin-form .form-textarea,
+.admin-form .form-select {
+    border-radius: 1.5rem;
+    border: 1px solid #d1d5db;
+    background: white;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    color: #1b1b18;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: all 0.2s;
+}
+
+.admin-form.dark .form-input,
+.admin-form.dark .form-textarea,
+.admin-form.dark .form-select {
+    border-color: #374151;
+    background: #0f0f0f;
+    color: #f9fafb;
+}
+
+.admin-form .form-input:focus,
+.admin-form .form-textarea:focus,
+.admin-form .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.admin-form.dark .form-input:focus,
+.admin-form.dark .form-textarea:focus,
+.admin-form.dark .form-select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+}
+
+.admin-form .form-textarea {
+    resize: vertical;
+    min-height: 6rem;
+}
+
+.admin-form .form-checkbox-group {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    border-radius: 1.5rem;
+    border: 1px solid #d1d5db;
+    background: white;
+    padding: 1rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.admin-form.dark .form-checkbox-group {
+    border-color: #374151;
+    background: #0f0f0f;
+}
+
+.admin-form .form-checkbox {
+    height: 1rem;
+    width: 1rem;
+    margin-right: 0.75rem;
+    accent-color: #2563eb;
+}
+
+.admin-form .form-checkbox-label {
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.admin-form.dark .form-checkbox-label {
+    color: #9ca3af;
+}
+
+.admin-form .form-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border: 1px solid #d1d5db;
+    background: white;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.admin-form.dark .form-toggle {
+    border-color: #374151;
+    background: #0f0f0f;
+}
+
+.admin-form .form-toggle-switch {
+    position: relative;
+    display: inline-block;
+    height: 1.5rem;
+    width: 2.75rem;
+    border-radius: 9999px;
+    background: #d1d5db;
+    transition: background-color 0.2s;
+}
+
+.admin-form .form-toggle-switch::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    height: 1rem;
+    width: 1rem;
+    border-radius: 50%;
+    background: white;
+    transition: transform 0.2s;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.admin-form .form-toggle input:checked + .form-toggle-switch {
+    background: #2563eb;
+}
+
+.admin-form .form-toggle input:checked + .form-toggle-switch::before {
+    transform: translateX(1.25rem);
+}
+
+.admin-form .form-toggle-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.admin-form.dark .form-toggle-label {
+    color: #9ca3af;
+}
+
+.admin-form .form-error {
+    font-size: 0.75rem;
+    color: #dc2626;
+    margin-top: 0.25rem;
+}
+
+.admin-form .form-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background: #2563eb;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.admin-form .form-submit:hover {
+    background: #1d4ed8;
+}
+
+.admin-form .form-submit:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+    .admin-form-container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .admin-form .form-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .admin-form-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}

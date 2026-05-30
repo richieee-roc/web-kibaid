@@ -1,0 +1,431 @@
+/* Admin Dashboard Styles */
+.admin-dashboard {
+    background: #f9fafb;
+    min-height: 100vh;
+}
+
+.admin-dashboard.dark {
+    background: #0a0a0a;
+}
+
+.admin-dashboard .dashboard-container {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+.admin-dashboard .dashboard-header {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.admin-dashboard .dashboard-title {
+    font-size: 1.875rem;
+    font-weight: 600;
+    color: #1b1b18;
+}
+
+.admin-dashboard.dark .dashboard-title {
+    color: white;
+}
+
+.admin-dashboard .dashboard-subtitle {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.admin-dashboard.dark .dashboard-subtitle {
+    color: #9ca3af;
+}
+
+.admin-dashboard .dashboard-stats {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.admin-dashboard .stat-card {
+    border-radius: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    border: 1px solid #d1d5db;
+}
+
+.admin-dashboard.dark .stat-card {
+    background: #111111;
+    border-color: #374151;
+}
+
+.admin-dashboard .stat-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.admin-dashboard .stat-card-title {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.admin-dashboard.dark .stat-card-title {
+    color: #9ca3af;
+}
+
+.admin-dashboard .stat-card-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-dashboard .stat-card-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.admin-dashboard.dark .stat-card-icon.blue {
+    background: #1e3a8a;
+    color: #60a5fa;
+}
+
+.admin-dashboard .stat-card-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.admin-dashboard.dark .stat-card-icon.green {
+    background: #14532d;
+    color: #4ade80;
+}
+
+.admin-dashboard .stat-card-icon.yellow {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.admin-dashboard.dark .stat-card-icon.yellow {
+    background: #451a03;
+    color: #facc15;
+}
+
+.admin-dashboard .stat-card-icon.red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.admin-dashboard.dark .stat-card-icon.red {
+    background: #450a0a;
+    color: #f87171;
+}
+
+.admin-dashboard .stat-card-value {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #1b1b18;
+    margin-bottom: 0.25rem;
+}
+
+.admin-dashboard.dark .stat-card-value {
+    color: white;
+}
+
+.admin-dashboard .stat-card-change {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.admin-dashboard .stat-card-change.positive {
+    color: #16a34a;
+}
+
+.admin-dashboard .stat-card-change.negative {
+    color: #dc2626;
+}
+
+.admin-dashboard .dashboard-content {
+    display: grid;
+    gap: 2rem;
+}
+
+.admin-dashboard .dashboard-section {
+    border-radius: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    border: 1px solid #d1d5db;
+}
+
+.admin-dashboard.dark .dashboard-section {
+    background: #111111;
+    border-color: #374151;
+}
+
+.admin-dashboard .dashboard-section-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1b1b18;
+    margin-bottom: 1rem;
+}
+
+.admin-dashboard.dark .dashboard-section-title {
+    color: white;
+}
+
+.admin-dashboard .dashboard-section-subtitle {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 1.5rem;
+}
+
+.admin-dashboard.dark .dashboard-section-subtitle {
+    color: #9ca3af;
+}
+
+.admin-dashboard .dashboard-chart {
+    height: 16rem;
+    border-radius: 1rem;
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+}
+
+.admin-dashboard.dark .dashboard-chart {
+    background: #0f0f0f;
+    border-color: #374151;
+}
+
+.admin-dashboard .dashboard-recent {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.admin-dashboard .recent-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+    transition: all 0.2s;
+}
+
+.admin-dashboard.dark .recent-item {
+    background: #0f0f0f;
+    border-color: #374151;
+}
+
+.admin-dashboard .recent-item:hover {
+    background: #f3f4f6;
+}
+
+.admin-dashboard.dark .recent-item:hover {
+    background: #1b1b18;
+}
+
+.admin-dashboard .recent-item-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    background: #dbeafe;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.admin-dashboard.dark .recent-item-avatar {
+    background: #1e3a8a;
+    color: #60a5fa;
+}
+
+.admin-dashboard .recent-item-content {
+    flex: 1;
+}
+
+.admin-dashboard .recent-item-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1b1b18;
+    margin-bottom: 0.25rem;
+}
+
+.admin-dashboard.dark .recent-item-title {
+    color: white;
+}
+
+.admin-dashboard .recent-item-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.admin-dashboard.dark .recent-item-subtitle {
+    color: #9ca3af;
+}
+
+.admin-dashboard .recent-item-time {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.admin-dashboard.dark .recent-item-time {
+    color: #6b7280;
+}
+
+.admin-dashboard .recent-item-status {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.625rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.admin-dashboard .recent-item-status.new {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.admin-dashboard.dark .recent-item-status.new {
+    background: #451a03;
+    color: #fde68a;
+}
+
+.admin-dashboard .recent-item-status.read {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.admin-dashboard.dark .recent-item-status.read {
+    background: #14532d;
+    color: #bbf7d0;
+}
+
+/* Quick Actions */
+.admin-dashboard .quick-actions {
+    display: grid;
+    gap: 1rem;
+}
+
+.admin-dashboard .quick-action {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: #f9fafb;
+    border: 1px solid #d1d5db;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+
+.admin-dashboard.dark .quick-action {
+    background: #0f0f0f;
+    border-color: #374151;
+}
+
+.admin-dashboard .quick-action:hover {
+    background: #f3f4f6;
+    border-color: #2563eb;
+}
+
+.admin-dashboard.dark .quick-action:hover {
+    background: #1b1b18;
+    border-color: #60a5fa;
+}
+
+.admin-dashboard .quick-action-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    background: #dbeafe;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2563eb;
+}
+
+.admin-dashboard.dark .quick-action-icon {
+    background: #1e3a8a;
+    color: #60a5fa;
+}
+
+.admin-dashboard .quick-action-content {
+    flex: 1;
+}
+
+.admin-dashboard .quick-action-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1b1b18;
+    margin-bottom: 0.25rem;
+}
+
+.admin-dashboard.dark .quick-action-title {
+    color: white;
+}
+
+.admin-dashboard .quick-action-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.admin-dashboard.dark .quick-action-subtitle {
+    color: #9ca3af;
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+    .admin-dashboard .dashboard-container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .admin-dashboard .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-dashboard .dashboard-content {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .admin-dashboard .quick-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .admin-dashboard .dashboard-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .admin-dashboard .dashboard-stats {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .admin-dashboard .dashboard-content {
+        grid-template-columns: 1.5fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .admin-dashboard .dashboard-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
